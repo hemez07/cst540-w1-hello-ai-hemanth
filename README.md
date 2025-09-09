@@ -30,19 +30,4 @@ curl -s http://localhost:8000/health
 
 ---
 
-## **🔟 GitHub Integration in VS Code**
-
-1. Sign in to GitHub in VS Code.  
-2. Initialize Git:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Hello AI FastAPI app with Dockerfile"
-
-3.Push to GitHub:
-
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
 
